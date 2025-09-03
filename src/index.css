@@ -1,0 +1,109 @@
+.grid {
+    display: grid;
+    height: 100vh;
+    grid-template-columns: repeat(6, 1fr);
+    margin: auto;
+    column-gap: 0.5%;
+    row-gap: 1%;
+    padding:0.5%;
+    align-items: center;
+}
+.cell {
+    justify-content: center;
+    align-items: center;
+}
+
+.header {
+    background-color: black;
+    color: white;
+    height: 100px;
+    text-align: center;
+    vertical-align: middle;
+    line-height: 100px;
+    font-family: 'Comic Sans MS';
+}
+.header:hover {
+    transform: scale(1, -1);
+}
+.headerNoFlip {
+    background-color: black;
+    color: white;
+    height: 40px;
+    text-align: center;
+    vertical-align: middle;
+    line-height: 40px;
+    font-family: 'Comic Sans MS';
+}
+.headerNoFlipButton {
+    background-color: black;
+    border-style: none;
+    font-family: 'Comic Sans MS';
+    color:white;
+    padding: 5px;
+}
+
+.headerButton {
+    background-color: black;
+    border-style: none;
+    font-family: 'Comic Sans MS';
+    color:white;
+    padding: 10px;
+}
+.headerButton:hover {
+    color:lightgray;
+}
+
+.player {
+    background-color: white;
+    color: black;
+    height: 50px;
+    text-align: center;
+    vertical-align: middle;
+    line-height: 50px;
+    font-family: 'Comic Sans MS';
+
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    overflow-y: scroll;
+}
+
+ .pageChange, .sortButton {
+    display: block;
+    position:absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 1;
+    background-color: black;
+    border-style: none;
+    font-family: 'Comic Sans MS';
+    color:white;
+    padding: 10px;
+ }
+ .albumButton {
+    height: 225px;
+    width: 225px;
+    vertical-align: middle;
+    background-color: rgba(1, 1, 1,0);
+    border-style: none;
+}
+
+.table {
+    border-collapse: collapse;
+    margin: 1% 25px 25px 1%;
+    font-size: 0.9em;
+    font-family: sans-serif;
+    width: 98%;
+    font-family: 'Comic Sans MS';
+    padding: 12px 15px;
+    background-color: lightgray;
+}
+.table > tbody > tr > td {
+    padding: 20px 20px 20px 20px;
+}
+
+.table  :nth-child(2n) {
+    background-color: white;
+}
